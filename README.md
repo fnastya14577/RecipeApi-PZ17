@@ -1,0 +1,3 @@
+# ПЗ 17 — Кулинарная книга
+ASP.NET Core Web API, .NET 8, EF Core, SQLite. Категория 1:N Рецепты 1:N Ингредиенты. Ингредиент в этой модели — позиция конкретного рецепта.
+Откройте RecipeApi.csproj в Visual Studio 2022 с .NET 8. В терминале из папки проекта выполните `dotnet run --no-launch-profile`. Начальная миграция применяется автоматически, создаётся recipes.db с пятью записями в каждой таблице. Остановите сервер Ctrl+C. Базу можно открыть в DB Browser for SQLite и проверить таблицы Categories, Recipes, Ingredients и __EFMigrationsHistory. Маршруты и Swagger не входят в задание, поэтому браузер не нужен. Загрузите исходники в публичный репозиторий GitHub.
