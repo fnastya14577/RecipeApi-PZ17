@@ -7,7 +7,7 @@ public class AppDbContext(DbContextOptions<AppDbContext> options) : DbContext(op
     public DbSet<Recipe> Recipes => Set<Recipe>();
     public DbSet<Ingredient> Ingredients => Set<Ingredient>();
     protected override void OnModelCreating(ModelBuilder b)
-    {
+    { 
         b.Entity<Category>().ToTable("Categories");
         b.Entity<Recipe>().ToTable("Recipes");
         b.Entity<Ingredient>().ToTable("Ingredients");
